@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rekha Press Kit – Free Mixed-Reality Tracing App for Meta Quest 3</title>
+<meta name="description" content="Press kit for Rekha, the free Meta Quest 3 app that turns the headset into a tracing projector for real walls and floors. Fact sheet, story, screenshots, logos, video and contact.">
+<link rel="canonical" href="https://rekha.lovneo.com/press.html">
+<meta name="theme-color" content="#0c0e24">
+<link rel="icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rekha press kit">
+<meta property="og:description" content="Fact sheet, story, screenshots, logos and video for Rekha, the free mixed-reality tracing app for Meta Quest 3.">
+<meta property="og:url" content="https://rekha.lovneo.com/press.html">
+<meta property="og:image" content="https://rekha.lovneo.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  .facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-top: 14px; }
+  .facts dt { color: var(--muted); font-weight: 600; }
+  .facts dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 14px; }
+  .gallery figure { margin: 0; }
+  .gallery a img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+  .gallery figcaption { color: var(--muted); font-size: 14px; margin-top: 6px; }
+  video { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); background: #000; }
+  .logos { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 14px; }
+  .logos a { display: grid; place-items: center; background: var(--panel); border: 1px solid var(--line);
+    border-radius: 14px; padding: 16px; min-width: 140px; min-height: 120px; }
+  .logos img { max-width: 220px; max-height: 96px; height: auto; }
+  blockquote { margin: 14px 0; padding: 12px 18px; border-left: 3px solid var(--accent); background: var(--panel);
+    border-radius: 0 12px 12px 0; color: var(--ink); }
+  @media (max-width: 520px) { .facts { grid-template-columns: 1fr; } .facts dt { margin-top: 6px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="icon.png" alt="Rekha icon">
+    <a class="brand" href="./">Rekha</a>
+    <nav><a href="./">Home</a><a href="press.html">Press</a><a href="support.html">Support</a></nav>
+  </header>
+
+  <h1>Press kit</h1>
+  <p class="lede">Rekha turns a Meta Quest 3 into a free tracing projector. It places a drawing on your real wall or floor, and you trace it with real chalk, pencil or paint.</p>
+  <a class="cta" href="press/Rekha_Press_Kit.zip" download>Download the full press kit (ZIP, 45 MB)</a>
+  <p class="meta">Includes full-resolution store art, screenshots, logos, the 10-second intro video, a vertical reel, a GIF and a fact sheet. All assets may be used freely in coverage of Rekha.</p>
+
+  <h2>Fact sheet</h2>
+  <dl class="facts">
+    <dt>Name</dt><dd>Rekha: AR Tracing &amp; Drawing</dd>
+    <dt>Developer</dt><dd><a href="https://lovneo.com/">LOVNEO</a>, a solo developer (Divakar Babu, India)</dd>
+    <dt>Platform</dt><dd>Meta Quest 3 and Quest 3S (mixed reality)</dd>
+    <dt>Price</dt><dd>Free: no ads, no in-app purchases, no account</dd>
+    <dt>Release</dt><dd>17 November 2026 · latest version 1.1.0 (25 November 2026)</dd>
+    <dt>Store</dt><dd><a href="https://www.meta.com/experiences/rekha/1514136935105476/">Meta Horizon Store</a></dd>
+    <dt>Website</dt><dd><a href="https://rekha.lovneo.com/">rekha.lovneo.com</a></dd>
+    <dt>Press contact</dt><dd><a href="mailto:reachlovneo@gmail.com?subject=Rekha%20press">reachlovneo@gmail.com</a></dd>
+  </dl>
+
+  <h2>Watch</h2>
+  <video src="press/rekha_intro_720p.mp4" poster="press/intro_poster.jpg" controls muted playsinline preload="none"></video>
+
+  <h2>About Rekha</h2>
+  <p><strong>"Rekha"</strong> means <em>line</em> in Hindi and Sanskrit. The app projects a glowing line drawing onto a real wall, floor, table or canvas through the Quest 3's colour passthrough. You lock it in place and trace it with real materials. The guide is virtual, but the art is real.</p>
+  <p>A projector, the usual way to draw at large scale, needs a dark room, casts your shadow over the line and struggles to point at the floor. Rekha has none of those problems. That makes it useful for wall murals, rangoli and kolam, chalk art, lettering and large canvases, and for learning to draw by tracing.</p>
+
+  <h2>The story</h2>
+  <p>Big drawings are hard: the idea fits on a phone, but the wall is three metres wide. Quest 3 owners already wear a capable projector on their heads, so a solo developer at LOVNEO built Rekha to use it.</p>
+  <p>The hardest problem was stability. Early versions drifted a few millimetres as you walked. That's invisible in a game, but unusable when your pencil is on the line. The fix was to freeze a fixed world pose when you press Lock and let Meta's Mixed Reality Utility Kit keep tracking aligned to the room. The spot is also saved relative to the room, so a half-finished mural reappears in the same place the next day.</p>
+  <blockquote>"Stability beats features. One millimetre of drift matters more than ten new buttons." – Divakar Babu, developer of Rekha</blockquote>
+
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="card"><b>Any design</b><p>Built-in Beginner, Intermediate and Advanced gallery, or your own photos with optional photo-to-sketch conversion.</p></div>
+    <div class="card"><b>Any surface</b><p>Point and pinch to place it on walls, floors, tables and cupboards, using Meta scene understanding and the Depth API.</p></div>
+    <div class="card"><b>Locked to the room</b><p>The guide stays fixed while you walk along a big wall. "Back to locked spot" lets you continue the next day.</p></div>
+    <div class="card"><b>Made for drawing</b><p>Grid overlay, 6 line colours, opacity, mirror/flip, 3-point calibration, hand tracking or controllers.</p></div>
+    <div class="card"><b>Private</b><p>Works offline. No account, no ads, and images never leave the headset.</p></div>
+    <div class="card"><b>Tech</b><p>Unity 6 (URP), Meta XR SDK, MRUK, Depth API and hand tracking, all on-device.</p></div>
+  </div>
+
+  <h2>Images</h2>
+  <p class="meta">Click an image to open the full-size version. Full-resolution PNGs are in the ZIP.</p>
+  <div class="gallery">
+    <figure><a href="press/01_cover.jpg"><img src="press/01_cover.jpg" alt="Rekha key art: an artist in a Quest 3 painting a peacock mural" loading="lazy" width="1270" height="760"></a><figcaption>Key art</figcaption></figure>
+    <figure><a href="press/02_rangoli_floor.jpg"><img src="press/02_rangoli_floor.jpg" alt="A rangoli design placed on a real floor" loading="lazy" width="1270" height="760"></a><figcaption>Rangoli on the floor</figcaption></figure>
+    <figure><a href="press/05_peacock_wall.jpg"><img src="press/05_peacock_wall.jpg" alt="A peacock design locked to a real wall" loading="lazy" width="1270" height="760"></a><figcaption>Mural guide on a wall</figcaption></figure>
+    <figure><a href="press/03_floral_portrait_adjust.jpg"><img src="press/03_floral_portrait_adjust.jpg" alt="Adjusting a floral portrait design" loading="lazy" width="1270" height="760"></a><figcaption>Adjusting size and position</figcaption></figure>
+    <figure><a href="press/04_cartoon_sketch_settings.jpg"><img src="press/04_cartoon_sketch_settings.jpg" alt="Sketch settings for a cartoon design" loading="lazy" width="1270" height="760"></a><figcaption>Sketch and style settings</figcaption></figure>
+    <figure><a href="press/hero.jpg"><img src="press/hero.jpg" alt="Rekha wide banner" loading="lazy" width="1600" height="480"></a><figcaption>Wide banner</figcaption></figure>
+  </div>
+
+  <h2>Logos</h2>
+  <div class="logos">
+    <a href="press/rekha_icon_512.png" download><img src="press/rekha_icon_512.png" alt="Rekha app icon" width="96" height="96"></a>
+    <a href="press/rekha_wordmark.png" download><img src="press/rekha_wordmark.png" alt="Rekha wordmark"></a>
+  </div>
+
+  <h2>Contact</h2>
+  <p>For interviews, review questions or more footage, email <a href="mailto:reachlovneo@gmail.com?subject=Rekha%20press">reachlovneo@gmail.com</a>. We usually reply within a day.</p>
+
+  <footer><span>© 2026 <a href="https://lovneo.com/">LOVNEO</a></span><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a></footer>
+</div>
+</body>
+</html>
